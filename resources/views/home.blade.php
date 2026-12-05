@@ -13,7 +13,7 @@
         <div class="col-12 col-md-4">
             <div class="card h-100 shadow-sm">
                 <div class="card-body">
-                    <h5 class="card-title">Catat Tugas</h5>
+                    <h5 class="card-title">Catat Tugas Aku!</h5>
                     <p class="card-text">Tambahkan tugas lengkap dengan tenggat waktu.</p>
                 </div>
             </div>
